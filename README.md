@@ -1,4 +1,9 @@
 # Project_Index
+👋 Hi there! Thanks for visiting my GitHub portfolio.
+Here you'll find a collection of data analysis projects, including Python scripts, data visualizations, and exploratory insights. I'm actively learning, experimenting, and building, so feel free to explore the repositories, leave feedback, or connect with me.
+
+Enjoy browsing! 🚀
+
 
 ## Data Visualization 📊
 
